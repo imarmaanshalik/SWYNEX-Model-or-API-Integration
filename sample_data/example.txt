@@ -1,0 +1,23 @@
+Artificial Intelligence and Machine Learning
+
+Artificial Intelligence (AI) is a field of computer science focused on creating
+systems that can perform tasks that usually require human intelligence. Examples
+include understanding language, recognizing images, and making recommendations.
+
+Machine Learning (ML) is a subset of AI. It allows computers to learn patterns
+from data and improve their performance without being explicitly programmed for
+every individual task.
+
+Supervised learning is a type of machine learning that uses labeled examples.
+For example, an email classifier can learn from messages labeled as spam or not
+spam.
+
+Unsupervised learning uses data without predefined labels. It can discover
+groups or patterns, such as grouping customers with similar purchasing behavior.
+
+Natural Language Processing (NLP) helps computers work with human language.
+Common NLP applications include translation, text summarization, and chatbots.
+
+A model's performance should be evaluated using data that was not used for
+training. Accuracy can be useful, but precision, recall, and F1-score may be
+more informative when classes are imbalanced.

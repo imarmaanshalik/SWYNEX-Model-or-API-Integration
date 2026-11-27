@@ -1,0 +1,28 @@
+ARM Technologies — Sample Project Brief
+
+Project: Customer Support Knowledge Assistant
+
+Objective:
+Build a lightweight assistant that helps a support team find accurate answers in internal project documents. The first prototype accepts PDF and TXT files and answers questions using the uploaded content.
+
+Scope:
+The prototype supports one document at a time. It extracts text, splits the text into overlapping passages, retrieves relevant passages using TF-IDF similarity, and sends those passages to an AI language model for a grounded answer.
+
+Project milestones:
+1. Requirements and sample document preparation: 2 days.
+2. Document upload and text extraction: 2 days.
+3. Passage retrieval and AI question answering: 3 days.
+4. User interface, testing, and documentation: 2 days.
+
+Success criteria:
+- A user can upload a PDF or TXT file.
+- The user can ask questions in natural language.
+- Answers should be based on the document, not general guesses.
+- When information is missing, the assistant should clearly say it could not find the answer.
+- The prototype should not expose API keys in source code or Git history.
+
+Limitations:
+Scanned PDFs may require OCR, which is not included. Very large documents may need more advanced indexing. The prototype does not provide user accounts, persistent storage, or enterprise access controls.
+
+Example facts:
+The first prototype supports PDF and TXT files. It uses TF-IDF to retrieve relevant passages and an OpenAI-compatible chat completion API to generate answers. The planned implementation takes nine working days across four milestones.

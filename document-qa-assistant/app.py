@@ -14,7 +14,7 @@ st.set_page_config(page_title="Document Q&A Assistant", page_icon="📄", layout
 st.title("📄 Document Q&A Assistant")
 st.caption("Upload a PDF or text file, ask a question, and get an AI answer grounded in the document.")
 
-api_key = os.getenv("OPENAI_API_KEY", "").strip()
+api_key = os.getenv(    "OPENAI_API_KEY",    st.secrets.get("OPENAI_API_KEY", "")).strip()
 model = os.getenv("OPENAI_MODEL", "gpt-4o-mini").strip()
 
 with st.sidebar:
